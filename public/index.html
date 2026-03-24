@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scoring Overview — Nomad Marketing</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="nav"></div>
+  <div class="container">
+    <h1>Scoring Overview</h1>
+    <div id="cards" class="cards"><div class="loading">Loading...</div></div>
+    <div class="filters" id="filters" style="display:none">
+      <label>Bedrooms:
+        <select id="bedroomFilter">
+          <option value="">All</option>
+          <option value="1">1 BR</option>
+          <option value="2">2 BR</option>
+          <option value="3">3 BR</option>
+          <option value="4">4 BR</option>
+          <option value="5">5 BR</option>
+          <option value="6">6+ BR</option>
+        </select>
+      </label>
+      <label>Min Priority:
+        <input type="number" id="minPriority" placeholder="0" min="0" max="100" step="5" style="width:80px">
+      </label>
+      <span id="filterCount" style="font-size:0.85rem;color:#64748b"></span>
+    </div>
+    <div class="table-wrap">
+      <table id="scoresTable">
+        <thead>
+          <tr>
+            <th data-col="rank">#</th>
+            <th data-col="property_name">Property</th>
+            <th data-col="bedrooms">BR</th>
+            <th data-col="priority_score">Priority</th>
+            <th data-col="nightly_rate">Rate</th>
+            <th data-col="occupancy_gap_15d">Gap 15d</th>
+            <th data-col="occupancy_gap_30d">Gap 30d</th>
+            <th data-col="occupancy_gap_60d">Gap 60d</th>
+            <th data-col="yield_score">Yield</th>
+            <th data-col="gap_score">Gap</th>
+            <th data-col="seasonal_score">Seasonal</th>
+            <th data-col="benchmark_score">Benchmark</th>
+            <th data-col="rating_score">Rating</th>
+            <th data-col="facebook_pct">FB%</th>
+            <th data-col="google_pct">Goog%</th>
+          </tr>
+        </thead>
+        <tbody id="scoresBody"></tbody>
+      </table>
+    </div>
+  </div>
+  <script src="/shared.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
